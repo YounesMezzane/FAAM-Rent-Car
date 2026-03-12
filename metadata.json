@@ -1,0 +1,7 @@
+{
+  "name": "FAAM Rent Car",
+  "description": "Premium luxury car rental service in Morocco. Modern, bilingual (EN/FR) platform for booking luxury and economy vehicles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
